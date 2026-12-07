@@ -7,6 +7,37 @@
         <language>en</language>
         <!-- Add new versions above this line -->
         <item>
+            <title>Argo 1.5</title>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+            <description xml:lang="es"><![CDATA[
+                <h2>Novedades de 1.5</h2>
+                <ul>
+                    <li><strong>Propón capítulos a partir de una transcripción.</strong> Con Apple Intelligence, Argo genera una propuesta en tu Mac sin clave de API. Requiere un Mac con chip de Apple, macOS 26 o posterior y Apple Intelligence activado y listo.</li>
+                    <li><strong>Ajusta la propuesta en Argo.</strong> Pide cambios, reduce el número de capítulos o edita sus títulos antes de incorporarlos al episodio.</li>
+                    <li><strong>Elige el motor.</strong> También puedes usar OpenAI o Claude en equipos compatibles con Argo. Cada servicio requiere su propia clave de API y puede generar costes.</li>
+                    <li><strong>Recupera la transcripción de episodios publicados.</strong> Al abrir un JSON desde el servidor, Argo carga el VTT o SRT del mismo nombre si está disponible. Puedes usarlo para escuchar y revisar el episodio o proponer capítulos.</li>
+                </ul>
+            ]]></description>
+            <description xml:lang="en"><![CDATA[
+                <h2>What’s new in 1.5</h2>
+                <ul>
+                    <li><strong>Suggest chapters from a transcript.</strong> With Apple Intelligence, Argo generates suggestions on your Mac without an API key. Requires an Apple silicon Mac with macOS 26 or later and Apple Intelligence enabled and ready.</li>
+                    <li><strong>Refine suggestions in Argo.</strong> Request changes, reduce the number of chapters, or edit their titles before adding them to the episode.</li>
+                    <li><strong>Choose your provider.</strong> OpenAI and Claude are also available on Macs that can run Argo. Each service requires its own API key and may incur charges.</li>
+                    <li><strong>Load transcripts for published episodes.</strong> When you open a JSON file from your server, Argo loads the matching VTT or SRT if available. Use it to play and review the episode or suggest chapters.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Mon, 07 Dec 2026 12:53:09 +0100</pubDate>
+            <enclosure
+                url="https://github.com/emilcar74/argo-site/releases/download/v1.5/Argo.dmg"
+                sparkle:edSignature="8LO4xf+6LmvonU/MwvKEi3FFlCAssMvUMS6dUu6kRgSqiLJtEKZNe06NwMgFKQERpvFpbB20B0BEsyGMKpyDCw=="
+                length="4556337"
+                type="application/octet-stream"/>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+        </item>
+
+        <item>
             <title>Version 1.4.1</title>
             <sparkle:version>10</sparkle:version>
             <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
