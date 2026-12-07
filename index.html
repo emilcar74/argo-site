@@ -402,7 +402,7 @@
       <a class="brand" href="#top">
         <span class="appicon"><span>01:23</span></span>
         <span class="bname">Argo</span>
-        <span class="bver">v1.4.1</span>
+        <span class="bver">v1.5</span>
       </a>
       <div class="nav-links">
         <a href="#como" data-i18n="nav_how">Cómo funciona</a>
@@ -431,7 +431,7 @@
     <div class="wrap hero-in">
       <span class="eyebrow" data-i18n="hero_eyebrow">App para macOS · Podcasting 2.0</span>
       <h1 data-i18n="hero_h1">Del MP3 al episodio<br /><span class="tc">listo para publicar.</span></h1>
-      <p class="hero-sub" data-i18n="hero_sub">Importa o crea los <b>capítulos de tu MP3</b> y, si no los lleva, incrústalos sin recodificar el audio. Revisa el episodio y transcríbelo con MacWhisper. Sube <b>audio, carátula, transcripción, JSON e imágenes</b> a tu servidor desde una misma app.</p>
+      <p class="hero-sub" data-i18n="hero_sub">Importa los <b>capítulos de tu MP3</b> o genera una propuesta desde la transcripción con Apple Intelligence. Ajusta los capítulos, revisa el episodio y sube <b>audio, carátula, transcripción, JSON e imágenes</b> a tu servidor desde Argo.</p>
       <div class="hero-cta">
         <a class="btn primary" href="#precio">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="m8 7 4-4 4 4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
@@ -617,7 +617,7 @@
       <div class="price-wrap reveal">
         <div class="price">
           <div class="tag" data-i18n="price_tag">Argo para macOS</div>
-          <div class="amt"><span data-i18n="price_free">Gratis</span><small> · v1.4.1</small></div>
+          <div class="amt"><span data-i18n="price_free">Gratis</span><small> · v1.5</small></div>
           <div class="note" data-i18n="price_note">Descarga directa · sin App Store, sin telemetría</div>
           <ul>
             <li data-i18n="price_li1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Capítulos del MP3 y vista previa</li>
@@ -647,7 +647,18 @@
       <div class="changelog reveal">
         <div class="cl-entry">
           <div class="cl-meta">
-            <div class="cl-ver">v1.4.1 <span class="latest" data-i18n="cl_latest">Última</span></div>
+            <div class="cl-ver">v1.5 <span class="latest" data-i18n="cl_latest">Última</span></div>
+            <div class="cl-date" data-i18n="cl_d15">7 de diciembre de 2026</div>
+          </div>
+          <ul class="cl-list">
+            <li><span class="cl-tag new" data-i18n="cl_new">Nuevo</span><span data-i18n="cl_15_1">Genera una propuesta de capítulos a partir de una transcripción con Apple Intelligence. Pide cambios, reduce el número de capítulos o edita sus títulos antes de incorporarlos al episodio.</span></li>
+            <li><span class="cl-tag new" data-i18n="cl_new">Nuevo</span><span data-i18n="cl_15_2">También puedes usar las API de OpenAI y Claude. Cada servicio requiere su propia clave y puede generar costes.</span></li>
+            <li><span class="cl-tag imp" data-i18n="cl_imp">Mejora</span><span data-i18n="cl_15_3">Al abrir el JSON de un episodio desde el servidor, Argo carga el VTT o SRT del mismo nombre si está disponible. Puedes usar esa transcripción para proponer capítulos de episodios ya publicados.</span></li>
+          </ul>
+        </div>
+        <div class="cl-entry">
+          <div class="cl-meta">
+            <div class="cl-ver">v1.4.1</div>
             <div class="cl-date" data-i18n="cl_d141">13 de noviembre de 2026</div>
           </div>
           <ul class="cl-list">
@@ -771,7 +782,7 @@
         </details>
         <details>
           <summary data-i18n="faq_q2">¿Y si el MP3 no lleva capítulos?<span class="pl"></span></summary>
-          <div class="ans" data-i18n="faq_a2">Puedes crearlos a mano, importar un JSON o usar OCR. Después puedes incrustarlos en una copia del MP3 y subirla al servidor o exportarla, sin recodificar el audio ni modificar el original.</div>
+          <div class="ans" data-i18n="faq_a2">Puedes proponerlos a partir de una transcripción, crearlos a mano, importar un JSON o usar OCR. Después puedes incrustarlos en una copia del MP3 y subirla al servidor o exportarla, sin recodificar el audio ni modificar el original.</div>
         </details>
         <details>
           <summary data-i18n="faq_q3">¿Argo modifica el feed del podcast?<span class="pl"></span></summary>
@@ -783,11 +794,15 @@
         </details>
         <details>
           <summary data-i18n="faq_q5">¿Mis datos salen de mi Mac?<span class="pl"></span></summary>
-          <div class="ans" data-i18n="faq_a5">Argo no tiene cuenta ni telemetría. Editas y previsualizas en tu Mac, y eliges qué archivos subir a tu servidor. Si usas la transcripción, el tratamiento del audio depende del modelo o servicio que tengas elegido en MacWhisper.</div>
+          <div class="ans" data-i18n="faq_a5">Argo no tiene cuenta ni telemetría. Apple Intelligence genera los capítulos en tu Mac. Si eliges OpenAI o Claude, Argo envía la transcripción al proveedor elegido. Si transcribes con MacWhisper, el tratamiento del audio depende del modelo o servicio que tengas configurado allí.</div>
         </details>
         <details>
           <summary data-i18n="faq_q6">¿Qué necesito para transcribir?<span class="pl"></span></summary>
           <div class="ans" data-i18n="faq_a6">MacWhisper y su herramienta de línea de comandos (CLI) instalados. Argo utiliza el modelo que tengas configurado en MacWhisper. Puedes activar la transcripción al abrir un MP3 en Ajustes → General, o importar un VTT o SRT generado con otra herramienta.</div>
+        </details>
+        <details>
+          <summary data-i18n="faq_q7">¿Qué necesito para proponer capítulos con IA?<span class="pl"></span></summary>
+          <div class="ans" data-i18n="faq_a7">Una transcripción del episodio. Apple Intelligence funciona en un Mac con chip de Apple, macOS 26 o posterior y Apple Intelligence activado. Para usar OpenAI o Claude, configura la clave del proveedor en Ajustes → General. El servicio puede generar costes.</div>
         </details>
       </div>
     </div>
@@ -832,7 +847,7 @@
         </div>
       </div>
       <div class="foot-bottom">
-        <span data-i18n="foot_copy">© 2026 Argo · v1.4.1</span>
+        <span data-i18n="foot_copy">© 2026 Argo · v1.5</span>
         <span data-i18n="foot_made">Hecho con amor para la comunidad podcastera</span>
       </div>
     </div>
@@ -865,7 +880,7 @@
       nav_dl: "Download",
       hero_eyebrow: "macOS app · Podcasting 2.0",
       hero_h1: "From MP3 to an episode<br /><span class=\"tc\">ready to publish.</span>",
-      hero_sub: "Import or create <b>MP3 chapters</b> and, if your file has none, embed them without re-encoding the audio. Preview the episode and transcribe it with MacWhisper. Upload <b>audio, cover, transcript, JSON and images</b> to your server from one app.",
+      hero_sub: "Import your <b>MP3 chapters</b> or let Apple Intelligence suggest chapters from a transcript. Refine them, preview the episode, and upload <b>audio, cover, transcript, JSON and images</b> to your server from Argo.",
       hero_dl: "Download for macOS",
       hero_see: "See how it works",
       hero_micro: '<span>Free</span><span class="sep">·</span><span>macOS 13+</span><span class="sep">·</span><span>Apple Silicon &amp; Intel</span><span class="sep">·</span><span>No Argo account</span>',
@@ -916,19 +931,21 @@
       faq_q1: 'Do I need an internet connection?<span class="pl"></span>',
       faq_a1: "Editing, reading MP3 chapters, listening and OCR run on your Mac. A connection is needed to access your server. Transcription depends on the local model or service configured in MacWhisper.",
       faq_q2: "What if my MP3 has no chapters?<span class=\"pl\"></span>",
-      faq_a2: "Create chapters by hand, import a JSON file or use OCR. Then embed them in a copy of the MP3 and upload or export it, without re-encoding the audio or changing the original.",
+      faq_a2: "Suggest chapters from a transcript, create them by hand, import a JSON file or use OCR. Then embed them in a copy of the MP3 and upload or export it, without re-encoding the audio or changing the original.",
       faq_q3: "Does Argo modify my podcast feed?<span class=\"pl\"></span>",
       faq_a3: "No. Argo prepares and uploads files to your server. Adding their URLs to the feed is handled by your hosting or publishing tool. Chapters are exported as Podcasting 2.0 JSON.",
       faq_q4: 'Can I upload straight to my host?<span class="pl"></span>',
       faq_a4: "Yes. Configure each podcast’s FTP or SFTP destination and choose the files to upload: MP3, cover, transcript, JSON and images. Passwords are stored in the macOS Keychain.",
       faq_q5: 'Does my data leave my Mac?<span class="pl"></span>',
-      faq_a5: "Argo has no account or telemetry. Edit and preview on your Mac, then choose which files to upload to your server. When transcribing, audio processing depends on the model or service selected in MacWhisper.",
+      faq_a5: "Argo has no account or telemetry. Apple Intelligence generates chapters on your Mac. If you choose OpenAI or Claude, Argo sends the transcript to that provider. When transcribing with MacWhisper, audio processing depends on the model or service you selected there.",
+      faq_q7: 'What do I need to suggest chapters with AI?<span class="pl"></span>',
+      faq_a7: "You'll need an episode transcript. Apple Intelligence requires an Apple silicon Mac with macOS 26 or later and Apple Intelligence enabled. To use OpenAI or Claude, add the provider's API key in Settings → General. The service may incur charges.",
       closer_h2: "Your next episode, ready to go.",
       closer_p: "Open the MP3, prepare its chapters, check the artwork and gather the files for publishing. All from Argo, on your Mac.",
       foot_tag: "Chapters, audio, artwork and transcripts. Prepare your episode in an app built for macOS.",
       foot_product: "Product",
       foot_dl: "Download",
-      foot_copy: "© 2026 Argo · v1.4.1",
+      foot_copy: "© 2026 Argo · v1.5",
       foot_made: "Made with love for the podcasting community",
       foot_author: 'Made by <a href="https://sujetameelmicro.com" target="_blank" rel="noopener">Emilio Cano</a>',
       cl_eyebrow: "What's new",
@@ -938,6 +955,10 @@
       cl_new: "New",
       cl_imp: "Improved",
       cl_fix: "Fixed",
+      cl_d15: "December 7, 2026",
+      cl_15_1: "Generate chapter suggestions from a transcript with Apple Intelligence. Request changes, reduce the number of chapters, or edit their titles before adding them to the episode.",
+      cl_15_2: "OpenAI and Claude APIs are also available. Each service requires its own API key and may incur charges.",
+      cl_15_3: "When you open an episode JSON from your server, Argo loads the matching VTT or SRT if available. Use that transcript to suggest chapters for already-published episodes.",
       cl_d141: "November 13, 2026",
       cl_141_1: "Embed chapters created in Argo in a copy of your MP3, then upload or export it without re-encoding the audio or changing the original.",
       cl_d140: "November 10, 2026",
